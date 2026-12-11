@@ -1,0 +1,6 @@
+name: HideScoreNumbers
+version: '1.0'
+main: fun.krypton.hidenumbers.HideNumbersPlugin
+api-version: '1.21'
+author: KryptonMC
+description: Hides red scoreboard numbers natively on Paper 1.21+
